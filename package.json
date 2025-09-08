@@ -1,0 +1,40 @@
+{
+  "name": "capacitor-app",
+  "version": "1.0.0",
+  "description": "An Amazing Capacitor App",
+  "type": "module",
+  "keywords": [
+    "capacitor",
+    "mobile"
+  ],
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "ios": "npx cap run ios --livereload",
+    "ios:live": "npx cap run ios --livereload --external",
+    "android": "npx cap run android --livereload",
+    "android:live": "npx cap run android --livereload --external",
+    "sync": "npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/camera": "latest",
+    "@capacitor/core": "latest",
+    "@capacitor/ios": "^7.4.3",
+    "@capacitor/splash-screen": "latest",
+    "@revenuecat/purchases-capacitor": "^11.2.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "latest",
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^5.4.2"
+  },
+  "author": "",
+  "license": "ISC"
+}
